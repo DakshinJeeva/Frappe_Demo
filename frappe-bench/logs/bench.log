@@ -26,3 +26,87 @@
 2026-05-28 19:32:05,368 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench schedule
 2026-05-28 19:32:05,378 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench serve --port 8000
 2026-05-28 19:32:05,379 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench worker
+2026-05-29 06:00:01,247 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench --verbose --site all backup
+2026-05-29 11:26:05,051 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench get-app erpnext --branch version-15
+2026-05-29 11:26:05,665 LOG Getting erpnext
+2026-05-29 11:26:05,665 DEBUG cd ./apps && git clone https://github.com/frappe/erpnext.git --branch version-15 --depth 1 --origin upstream
+2026-05-29 11:26:11,553 LOG Installing erpnext
+2026-05-29 11:26:11,554 DEBUG cd /home/dakshin-jeeva/Projects/Frappe/frappe-bench && uv pip install --quiet --upgrade -e /home/dakshin-jeeva/Projects/Frappe/frappe-bench/apps/erpnext  --python /home/dakshin-jeeva/Projects/Frappe/frappe-bench/env/bin/python
+2026-05-29 11:26:17,253 DEBUG cd /home/dakshin-jeeva/Projects/Frappe/frappe-bench/apps/erpnext && yarn install --check-files
+2026-05-29 11:26:17,787 DEBUG bench build --app erpnext
+2026-05-29 11:26:17,885 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench build --app erpnext
+2026-05-29 11:26:28,072 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench new-site test.local
+2026-05-29 11:27:27,530 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench --site test.local install-app erpnext
+2026-05-29 11:28:45,118 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench --site test.local install-app erpnext
+2026-05-29 11:29:59,703 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench start
+2026-05-29 11:29:59,863 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench schedule
+2026-05-29 11:29:59,866 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench worker
+2026-05-29 11:29:59,875 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench serve --port 8000
+2026-05-29 11:29:59,877 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench watch
+2026-05-29 11:46:37,894 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench list-apps
+2026-05-29 11:47:06,225 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench get-app erpnext --branch version-15
+2026-05-29 11:47:18,316 INFO App moved from apps/erpnext to archived/apps/erpnext-2026-05-29
+2026-05-29 11:47:18,318 LOG Getting erpnext
+2026-05-29 11:47:18,318 DEBUG cd ./apps && git clone https://github.com/frappe/erpnext.git --branch version-15 --depth 1 --origin upstream
+2026-05-29 11:47:24,499 LOG Installing erpnext
+2026-05-29 11:47:24,499 DEBUG cd /home/dakshin-jeeva/Projects/Frappe/frappe-bench && uv pip install --quiet --upgrade -e /home/dakshin-jeeva/Projects/Frappe/frappe-bench/apps/erpnext  --python /home/dakshin-jeeva/Projects/Frappe/frappe-bench/env/bin/python
+2026-05-29 11:47:26,277 DEBUG cd /home/dakshin-jeeva/Projects/Frappe/frappe-bench/apps/erpnext && yarn install --check-files
+2026-05-29 11:47:26,474 DEBUG bench build --app erpnext
+2026-05-29 11:47:26,562 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench build --app erpnext
+2026-05-29 11:47:56,728 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench --site test.local install-app erpnext
+2026-05-29 11:48:09,605 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench restart
+2026-05-29 11:48:15,634 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench list-apps
+2026-05-29 11:49:09,025 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench list-sites
+2026-05-29 11:49:59,103 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench --site test.local list-apps
+2026-05-29 11:50:03,987 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench --site mysite.local list-apps
+2026-05-29 11:50:23,836 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench use test.local
+2026-05-29 11:50:29,120 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench restart
+2026-05-29 11:50:59,582 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench start
+2026-05-29 11:50:59,747 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench worker
+2026-05-29 11:50:59,755 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench watch
+2026-05-29 11:50:59,764 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench serve --port 8000
+2026-05-29 11:50:59,768 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench schedule
+2026-05-29 12:00:01,862 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench --verbose --site all backup
+2026-05-29 12:21:36,154 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench start
+2026-05-29 12:21:36,311 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench schedule
+2026-05-29 12:21:36,311 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench serve --port 8000
+2026-05-29 12:21:36,312 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench watch
+2026-05-29 12:21:36,322 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench worker
+2026-05-29 12:21:41,773 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench --site test.local migrate
+2026-05-29 12:22:10,971 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench --site test.local migrate
+2026-05-29 12:23:33,032 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench start
+2026-05-29 12:23:33,190 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench serve --port 8000
+2026-05-29 12:23:33,190 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench worker
+2026-05-29 12:23:33,191 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench schedule
+2026-05-29 12:23:33,236 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench watch
+2026-05-29 12:26:49,418 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench --site test.local migrate
+2026-05-29 12:27:30,779 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench start
+2026-05-29 12:27:30,940 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench schedule
+2026-05-29 12:27:30,941 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench watch
+2026-05-29 12:27:30,949 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench worker
+2026-05-29 12:27:30,959 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench serve --port 8000
+2026-05-29 12:28:47,127 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench --site test.local migrate
+2026-05-29 12:29:21,908 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench --site test.local migrate --skip-failing
+2026-05-29 12:29:29,672 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench --site test.local clear-cache
+2026-05-29 12:29:35,587 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench --site test.local clear-website-cache
+2026-05-29 12:29:43,295 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench --site test.local migrate
+2026-05-29 12:30:12,777 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench reload-doc erpnext contacts doctype contact
+2026-05-29 12:31:03,052 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench --site test.local reinstall
+2026-05-29 12:32:48,381 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench --site test.local migrate
+2026-05-29 12:32:57,185 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench restart
+2026-05-29 13:33:31,818 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench restart
+2026-05-29 13:34:48,290 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench start
+2026-05-29 13:34:48,452 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench worker
+2026-05-29 13:34:48,459 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench serve --port 8000
+2026-05-29 13:34:48,459 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench watch
+2026-05-29 13:34:48,468 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench schedule
+2026-05-29 13:36:26,685 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench restart
+2026-05-29 13:36:29,123 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench clear-cache
+2026-05-29 13:39:21,254 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench restart
+2026-05-29 13:40:16,102 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench restart
+2026-05-29 13:40:27,340 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench start
+2026-05-29 13:40:27,507 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench worker
+2026-05-29 13:40:27,508 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench schedule
+2026-05-29 13:40:27,515 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench serve --port 8000
+2026-05-29 13:40:27,516 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench watch
+2026-05-29 13:44:29,142 INFO /home/dakshin-jeeva/Projects/Frappe/frappe-env/bin/bench restart

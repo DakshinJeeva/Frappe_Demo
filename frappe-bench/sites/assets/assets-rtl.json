@@ -1,10 +1,13 @@
 {
-    "rtl_desk.bundle.css": "/assets/frappe/dist/css-rtl/desk.bundle.HGCYY2FT.css",
-    "rtl_email.bundle.css": "/assets/frappe/dist/css-rtl/email.bundle.BIF65I6U.css",
-    "rtl_login.bundle.css": "/assets/frappe/dist/css-rtl/login.bundle.DYSS2FNF.css",
-    "rtl_print.bundle.css": "/assets/frappe/dist/css-rtl/print.bundle.BNSD6L4O.css",
-    "rtl_print_format.bundle.css": "/assets/frappe/dist/css-rtl/print_format.bundle.AEPABX4W.css",
-    "rtl_report.bundle.css": "/assets/frappe/dist/css-rtl/report.bundle.G7PUWJGX.css",
-    "rtl_web_form.bundle.css": "/assets/frappe/dist/css-rtl/web_form.bundle.2YURAATR.css",
-    "rtl_website.bundle.css": "/assets/frappe/dist/css-rtl/website.bundle.HD7HB2V4.css"
+    "rtl_desk.bundle.css": "/assets/frappe/dist/css-rtl/desk.bundle.HHC3WZ5L.css",
+    "rtl_email.bundle.css": "/assets/frappe/dist/css-rtl/email.bundle.WR6YY43E.css",
+    "rtl_login.bundle.css": "/assets/frappe/dist/css-rtl/login.bundle.4IEUZBP4.css",
+    "rtl_print.bundle.css": "/assets/frappe/dist/css-rtl/print.bundle.RGRDYOGY.css",
+    "rtl_print_format.bundle.css": "/assets/frappe/dist/css-rtl/print_format.bundle.KOEJ4HRM.css",
+    "rtl_report.bundle.css": "/assets/frappe/dist/css-rtl/report.bundle.K2HBU4R7.css",
+    "rtl_web_form.bundle.css": "/assets/frappe/dist/css-rtl/web_form.bundle.6CJQWXUY.css",
+    "rtl_website.bundle.css": "/assets/frappe/dist/css-rtl/website.bundle.45IURTQM.css",
+    "rtl_erpnext-web.bundle.css": "/assets/erpnext/dist/css-rtl/erpnext-web.bundle.G7Q36XPQ.css",
+    "rtl_erpnext.bundle.css": "/assets/erpnext/dist/css-rtl/erpnext.bundle.HC2CKXGZ.css",
+    "rtl_erpnext_email.bundle.css": "/assets/erpnext/dist/css-rtl/erpnext_email.bundle.GGVTH53G.css"
 }

@@ -1,6 +1,6 @@
 {
  "background_workers": 1,
- "default_site": "mysite.local",
+ "default_site": "test.local",
  "file_watcher_port": 6787,
  "frappe_user": "dakshin-jeeva",
  "gunicorn_workers": 25,

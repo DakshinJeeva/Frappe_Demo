@@ -7,5 +7,15 @@
         "required": [],
         "idx": 1,
         "version": "15.109.0"
+    },
+    "erpnext": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "16fbf8299f0a90e0faf5620019c28e28cea25ed2",
+            "branch": "version-15"
+        },
+        "required": [],
+        "idx": 2,
+        "version": "15.109.0"
     }
 }
